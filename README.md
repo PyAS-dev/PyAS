@@ -29,10 +29,17 @@ It provides a user-friendly interface for solving equations, performing calculus
 
 ## Installation
 
-### Prerequisites
-- Python 3.7+ as the program is written in python
+### Required dependencies
+- Python 3.10+
 - `sympy` for symbolic computation
-- Optionally `mpmath` for arbitrary-presicion arithmetic
+- `mpmath` as `sympy` uses it as an external dependency
+
+### Optional dependencies
+
+| Dependency | Location |
+|---|---|
+| `scipy` | `NIntegral`, `NSolveODE` |
+| `numpy` | `NSolveODE` |
 
 ### Install SymPy
 ```bash
